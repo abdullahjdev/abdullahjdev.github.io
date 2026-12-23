@@ -169,6 +169,19 @@ section { padding: 72px 0; }
   box-shadow: 0 -1px 0 var(--line), 0 12px 40px rgba(0, 0, 0, 0.12);
 }
 
+/* Client work */
+.avatar { width: 120px; height: 120px; border-radius: 50%; object-fit: cover; margin-bottom: 28px; }
+.hero .proof { margin-top: 20px; font-size: 15px; }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; padding: 0 36px 36px; }
+.pair img { width: 100%; aspect-ratio: 2.1; object-fit: cover; object-position: top; border-radius: 12px; box-shadow: 0 0 0 1px var(--line); }
+.feature-snc .phones { background: var(--shade); }
+.sites { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.site .thumb { aspect-ratio: 2 / 1; overflow: hidden; background: var(--shade); }
+.site .thumb img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
+.site .meta { padding: 18px 20px 22px; }
+.site .name { margin: 0; font-size: 17px; font-weight: 600; letter-spacing: -0.01em; }
+.site .desc { margin: 6px 0 0; font-size: 15px; line-height: 1.45; color: var(--muted); }
+
 /* Small games grid */
 .subhead { margin: 56px 0 6px; font-size: 21px; letter-spacing: -0.015em; }
 .subhead + p { margin: 0 0 24px; color: var(--muted); }
@@ -203,7 +216,7 @@ section { padding: 72px 0; }
 @media (max-width: 900px) {
   .feature-drain { grid-template-columns: 1fr; }
   .feature-drain .phones { order: -1; }
-  .games { grid-template-columns: repeat(2, 1fr); }
+  .games, .sites { grid-template-columns: repeat(2, 1fr); }
 }
 @media (max-width: 600px) {
   body { font-size: 16px; }
@@ -217,6 +230,9 @@ section { padding: 72px 0; }
   .phones img { border-radius: 10px; }
   .feature-grab .shot { padding: 0 16px; }
   .games { gap: 12px; }
+  .sites, .pair { grid-template-columns: 1fr; }
+  .pair { padding: 0 16px 20px; gap: 12px; }
+  .avatar { width: 96px; height: 96px; }
   .game .meta { padding: 10px 12px 12px; }
   .game .desc { font-size: 13px; }
   .contact { padding: 44px 20px; }
